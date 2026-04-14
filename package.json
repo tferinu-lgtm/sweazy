@@ -1,0 +1,16 @@
+{
+  "name": "sweazy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "next": "latest",
+    "stripe": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest"
+  }
+}
